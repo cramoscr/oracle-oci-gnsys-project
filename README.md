@@ -105,6 +105,12 @@ The OCI Load Balancer distributes HTTP requests across both web application back
 
 ---
 
+# 🔎 OCI Environment — Quick Reference
+
+To locate existing resources in the OCI Console, see the [environment quick reference](docs/architecture/oci-environment-quick-reference.md) for the tenancy, region, compartment and last verified inventory.
+
+---
+
 # 📂 Repository Structure
 
 ```text
